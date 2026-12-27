@@ -1,0 +1,31 @@
+# Mediul Python local și fișierele temporare
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Configurări private și secrete
+.env
+.env.*
+!.env.example
+
+# Date locale, copii de siguranță și înregistrări video
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.bak
+backup/
+date_reale/
+filmari/
+*.mp4
+*.avi
+*.mov
+*.mkv
+rapoarte_private/
+
+# Modele mari
+*.pt
+*.pth
+*.onnx
+*.h5
